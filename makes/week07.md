@@ -1,4 +1,4 @@
-# Week 7 – Make 5: Mapping AI Worlds
+# Week 7 – Make 6: Mapping AI Worlds
 
 ## The Artifact
 

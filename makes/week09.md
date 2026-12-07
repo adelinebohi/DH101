@@ -1,4 +1,4 @@
-# Week 9 – Make 7: Bots & Generators
+# Week 9 – Make 8: Bots & Generators
 
 ## The Artifact
 

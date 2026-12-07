@@ -1,4 +1,4 @@
-# Week 4 – Make 2: Comic & Storytelling
+# Week 4 – Make 3: Comic & Storytelling
 
 ## The Artifact
 

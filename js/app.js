@@ -9,7 +9,7 @@
   // State
   const state = {
     currentTab: 'home',
-    selectedMakeWeek: 3,
+    selectedMakeWeek: 1,
     selectedReflectWeek: 1,
     selectedPageId: 'about',
     theme: 'light',
@@ -162,8 +162,11 @@
         state.selectedMakeWeek = wk;
         state.selectedReflectWeek = wk;
       }
-    } else if (state.currentTab === 'makes' && state.selectedMakeWeek < 3) {
-      state.selectedMakeWeek = 3;
+    } else if (state.currentTab === 'makes') {
+      const hasMake = DH101_DATA.weeks.some(w => w.num === state.selectedMakeWeek && w.makeNum !== null);
+      if (!hasMake) {
+        state.selectedMakeWeek = 1;
+      }
     }
 
     if (params.has('page')) {
@@ -237,6 +240,10 @@
       const makeLink = w.makeNum
         ? `<a href="#makes?week=${w.num}" class="card-footer-link">🛠️ Make ${w.makeNum} &rarr;</a>`
         : `<span style="color:var(--text-tertiary); font-size:0.85rem;">No Make (Reflection only)</span>`;
+      const externalLink = w.externalUrl
+        ? `<span style="color:var(--border-strong);">•</span>
+           <a href="${w.externalUrl}" target="_blank" rel="noopener" class="card-footer-link">🌐 ${w.externalLabel || 'Open Page'} &rarr;</a>`
+        : '';
 
       return `
       <div class="card-item">
@@ -248,6 +255,7 @@
         <p class="card-desc">${w.prompt}</p>
         <div style="display:flex; gap:0.5rem; margin-top:auto; align-items:center; flex-wrap:wrap;">
           ${makeLink}
+          ${externalLink}
           <span style="color:var(--border-strong);">•</span>
           <a href="#reflections?week=${w.num}" class="card-footer-link">💭 Reflection &rarr;</a>
         </div>
@@ -262,12 +270,12 @@
     const content = document.getElementById('make-detail-container');
     if (!scroller || !content) return;
 
-    // Filter to weeks that have critical makes (Weeks 3–14: Make 1 to Make 12)
+    // Filter to weeks that have critical makes (Week 1: Make 1; Weeks 3–14: Make 2 to Make 13)
     const makeWeeks = DH101_DATA.weeks.filter(w => w.makeNum !== null);
 
-    // If currently selected week has no make and not specified by query, default to week 3
+    // If currently selected week has no make and not specified by query, default to week 1
     if (!makeWeeks.some(w => w.num === state.selectedMakeWeek) && !window.location.hash.includes('week=')) {
-      state.selectedMakeWeek = 3;
+      state.selectedMakeWeek = 1;
     }
 
     // Render pills
@@ -314,7 +322,7 @@
     const content = document.getElementById('make-detail-container');
     if (!content) return;
 
-    // Handle case where week has no critical make (e.g. Week 1 or Week 2)
+    // Handle case where week has no critical make (e.g. Week 2)
     if (!current.hasMakeFile || !current.makeNum) {
       content.innerHTML = `
         <div class="detail-card">
@@ -326,15 +334,18 @@
               </div>
               <h2>Week ${current.num}: ${current.title}</h2>
               <p style="color: var(--text-secondary); font-size: 0.96rem;">
-                There is no critical make scheduled for Week ${current.num}. Critical makes begin in <strong>Week 3 (Make 1: Selfie & Identity)</strong>.
+                There is no critical make scheduled for Week ${current.num} (reflection only). View <strong>Week 1 (Make 1: Portfolio Website)</strong> or continue to <strong>Week 3 (Make 2: Selfie &amp; Identity)</strong>.
               </p>
             </div>
             <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
               <a href="#reflections?week=${current.num}" class="btn-primary" style="padding: 0.55rem 1rem; font-size: 0.88rem;">
                 💭 Week ${current.num} Reflection &rarr;
               </a>
+              <a href="#makes?week=1" class="btn-secondary" style="padding: 0.55rem 1rem; font-size: 0.88rem;">
+                🛠️ Go to Week 1 Make 1 &rarr;
+              </a>
               <a href="#makes?week=3" class="btn-secondary" style="padding: 0.55rem 1rem; font-size: 0.88rem;">
-                🛠️ Go to Week 3 Make 1 &rarr;
+                🛠️ Go to Week 3 Make 2 &rarr;
               </a>
             </div>
           </div>
@@ -367,6 +378,11 @@
             <p style="color: var(--text-secondary); font-size: 0.96rem;">${current.artifactOverview}</p>
           </div>
           <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+            ${current.externalUrl ? `
+              <a href="${current.externalUrl}" class="btn-primary" target="_blank" rel="noopener" style="padding: 0.55rem 1rem; font-size: 0.88rem;">
+                🌐 ${current.externalLabel || 'Open Make Page'} &rarr;
+              </a>
+            ` : ''}
             ${makeFilePath ? `
               <a href="${makeFilePath}" class="btn-secondary" target="_blank">
                 📄 View ${makeFilePath}

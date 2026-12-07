@@ -36,7 +36,7 @@ Digital Humanities Scholar & Critical Maker
 
 ### DH101 Critical Making Portfolio
 *Fall Semester 2026*
-- Documented 12 weekly critical making investigations spanning Reverse Engineering, Selfie & Identity, Remix Culture, Text & Distant Reading, AI Mapping, and AI Ecology.
+- Documented 13 weekly critical making investigations spanning Portfolio Website, Selfie & Identity, Remix Culture, Text & Distant Reading, AI Mapping, and AI Ecology.
 - Maintained comprehensive process notes, critical reflections, and transparent AI prompt logs.
 - Engineered a responsive, pastel-themed web portfolio featuring dark mode support and offline-capable client-side architecture.
 

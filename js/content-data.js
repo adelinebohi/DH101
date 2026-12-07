@@ -16,13 +16,13 @@ const DH101_DATA = {
   weeks: [
     {
       num: 1,
-      makeNum: null,
-      title: "Introduction & Reverse Engineering",
+      makeNum: 1,
+      title: "Portfolio Website",
       tag: "Foundations",
       pastelColor: "lavender",
       prompt: "What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?",
-      artifactOverview: "Course orientation, foundational concepts of critical making, and digital deconstruction.",
-      hasMakeFile: false,
+      artifactOverview: "Design and engineering of a responsive, pastel-themed DH 101 portfolio website with dark mode, markdown rendering, AI provenance logging, and a CV tab.",
+      hasMakeFile: true,
       hasReflection: true
     },
     {
@@ -38,7 +38,7 @@ const DH101_DATA = {
     },
     {
       num: 3,
-      makeNum: 1,
+      makeNum: 2,
       title: "Selfie & Identity",
       tag: "Identity & Vision",
       pastelColor: "rose",
@@ -49,7 +49,7 @@ const DH101_DATA = {
     },
     {
       num: 4,
-      makeNum: 2,
+      makeNum: 3,
       title: "Comic & Storytelling",
       tag: "Narrative",
       pastelColor: "butter",
@@ -60,7 +60,7 @@ const DH101_DATA = {
     },
     {
       num: 5,
-      makeNum: 3,
+      makeNum: 4,
       title: "GIF & Remix Culture",
       tag: "Remix & Appropriation",
       pastelColor: "sky",
@@ -71,7 +71,7 @@ const DH101_DATA = {
     },
     {
       num: 6,
-      makeNum: 4,
+      makeNum: 5,
       title: "Text & Distant Reading",
       tag: "Cultural Analytics",
       pastelColor: "orchid",
@@ -82,7 +82,7 @@ const DH101_DATA = {
     },
     {
       num: 7,
-      makeNum: 5,
+      makeNum: 6,
       title: "Mapping AI Worlds",
       tag: "Cartography & Supply Chains",
       pastelColor: "mint",
@@ -93,18 +93,20 @@ const DH101_DATA = {
     },
     {
       num: 8,
-      makeNum: 6,
+      makeNum: 7,
       title: "Networks of Knowledge & Power",
       tag: "Network Analysis",
       pastelColor: "butter",
       prompt: "Who is visible/invisible in AI networks? How does visualization reveal or obscure power?",
       artifactOverview: "Graph topology mapping citation networks and institutional gatekeeping in AI datasets.",
+      externalUrl: "makes/network/index.html",
+      externalLabel: "Open Network Page",
       hasMakeFile: true,
       hasReflection: true
     },
     {
       num: 9,
-      makeNum: 7,
+      makeNum: 8,
       title: "Bots & Generators",
       tag: "Procedural Generation",
       pastelColor: "lavender",
@@ -115,18 +117,20 @@ const DH101_DATA = {
     },
     {
       num: 10,
-      makeNum: 8,
+      makeNum: 9,
       title: "Games & Play",
       tag: "Interactive Systems",
       pastelColor: "rose",
       prompt: "How does AI change our relationship to play, rules, and narrative?",
       artifactOverview: "Twine or interactive procedural experience exploring algorithmic choices and agency.",
+      externalUrl: "https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play",
+      externalLabel: "Play Twine Story",
       hasMakeFile: true,
       hasReflection: true
     },
     {
       num: 11,
-      makeNum: 9,
+      makeNum: 10,
       title: "AI & Labor",
       tag: "Invisible Labor",
       pastelColor: "sky",
@@ -137,7 +141,7 @@ const DH101_DATA = {
     },
     {
       num: 12,
-      makeNum: 10,
+      makeNum: 11,
       title: "AI & Ecology",
       tag: "Ecological Footprint",
       pastelColor: "mint",
@@ -148,7 +152,7 @@ const DH101_DATA = {
     },
     {
       num: 13,
-      makeNum: 11,
+      makeNum: 12,
       title: "Futures of AI & Humanity",
       tag: "Speculative Futures",
       pastelColor: "orchid",
@@ -159,7 +163,7 @@ const DH101_DATA = {
     },
     {
       num: 14,
-      makeNum: 12,
+      makeNum: 13,
       title: "Final Showcase & Synthesis",
       tag: "Final Synthesis",
       pastelColor: "butter",
@@ -188,7 +192,53 @@ const DH101_DATA = {
   },
 
   makes: {
-    9: `# Week 9 – Make 7: Bots & Generators
+    1: `# Week 1 – Make 1: Portfolio Website
+
+## The Artifact
+
+For Week 1's Critical Make (**Make 1: Portfolio Website**), I designed and built this **DH 101: Critical Making & Digital Humanities** digital portfolio to document my weekly critical makes, process notes, AI interaction logs, theoretical reflections, and Curriculum Vitae across the semester.
+
+<div style="background: var(--bg-surface-subtle); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm); margin: 1.75rem 0;">
+  <h3 style="margin-top: 0; color: var(--text-primary);">🌐 Live DH101 Portfolio Architecture</h3>
+  <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+    A zero-dependency static web application built with semantic HTML5, custom CSS variables for pastel light/dark themes, and modular JavaScript rendering Markdown artifacts directly in the browser.
+  </p>
+  <ul style="margin-bottom: 1.25rem; color: var(--text-primary);">
+    <li><strong>Weekly Makes &amp; Reflections:</strong> Dedicated tabs organizing Weeks 1–14 chronologically, linking process documentation with 200–300 word critical reflections.</li>
+    <li><strong>Pastel Aesthetic &amp; Dark Mode:</strong> Dual-theme design system prioritizing readable contrast and visual clarity.</li>
+    <li><strong>CV &amp; Course Pages:</strong> Integrated Curriculum Vitae with print/PDF export alongside foundational statements on AI usage, sustainability, and accessibility.</li>
+    <li><strong>AI Use Log:</strong> Provenance tracker documenting generative prompts, model outputs, and human editorial decisions.</li>
+  </ul>
+  <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+    <a href="#home" class="btn-secondary" style="font-size: 0.85rem; padding: 0.4rem 0.9rem; text-decoration: none;">🏠 View Home Roadmap</a>
+    <a href="#cv" class="btn-secondary" style="font-size: 0.85rem; padding: 0.4rem 0.9rem; text-decoration: none;">🎓 View CV Tab</a>
+    <a href="https://github.com/adelinebohi/DH101" target="_blank" rel="noopener" class="btn-secondary" style="font-size: 0.85rem; padding: 0.4rem 0.9rem; text-decoration: none;">💻 View GitHub Repository &rarr;</a>
+  </div>
+</div>
+
+## Process Notes
+
+1. **Structure & Information Architecture**:
+   - Organized the portfolio into six primary views (\`Home\`, \`Makes\`, \`Reflections\`, \`Pages\`, \`AI Log\`, and \`CV\`) backed by individual Markdown files (\`makes/\`, \`reflections/\`, \`pages/\`) and a synchronized local data store (\`js/content-data.js\`) so the site works seamlessly both on GitHub Pages and offline.
+2. **Design System & Accessibility**:
+   - Crafted a soft pastel color palette paired with a full dark mode toggle (\`data-theme="dark"\`), responsive grid layouts, and keyboard-accessible tab navigation.
+3. **Critical Making Approach**:
+   - Building the portfolio from scratch instead of relying on an opaque template made the structure, styling, and content pipeline transparent and modifiable as new makes were added throughout the semester.
+
+## Reflection
+
+> **Reflect 1:** *What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?*
+
+*(Add your reflection response to this prompt here or in reflections/week01.md)*
+
+## Attribution & AI Use
+
+- **Tools Deployed:** HTML5, CSS3, Vanilla JavaScript, GitHub Pages, Markdown, and generative AI coding assistance.
+- **What AI Generated:** Initial responsive scaffolding, pastel light/dark CSS variable tokens, and Markdown parser utilities.
+- **Human Authorship & Critical Decision:** Selecting the pastel visual direction, requiring a dedicated CV tab, organizing the course weeks and make numbering, and authoring and curating all portfolio artifacts and reflections.
+`,
+
+    9: `# Week 9 – Make 8: Bots & Generators
 
 ## The Artifact
 
@@ -260,8 +310,8 @@ I judged "good" with three criteria: believability (could this be a real confere
 - **What AI generated:** the grammar and its vocabulary, the script that expanded it, the live bot, the shortlist of 8 titles with criteria, and first drafts of the process notes, design statement, and reflection.
 - **What I changed or decided:** [Add what you changed or decided here.]
 `,
-    3: `# Week 3 – Make 1: Selfie & Identity\n\n## The Artifact\n\nFor this week's Critical Make on **Selfie & Identity**, I explored how generative AI interprets, modifies, and co-constructs facial identity from a personal photographic reference.\n\n<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; text-align: center;">\n  <div style="background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: 14px; border: 1px solid var(--border-subtle);">\n    <img src="assets/images/week03-selfie-2.png" alt="1st AI Co-Constructed Portrait" style="width: 100%; max-width: 400px; height: auto; border-radius: 10px; box-shadow: var(--shadow-sm);">\n    <p style="margin-top: 0.75rem; font-weight: 600; font-size: 0.92rem; color: var(--text-primary);">Figure 1: 1st AI Co-Constructed Portrait</p>\n    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Generated using text prompt specifying age, sport, eye color, hair, and facial features.</p>\n  </div>\n\n  <div style="background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: 14px; border: 1px solid var(--border-subtle);">\n    <img src="assets/images/week03-selfie-1.jpg" alt="Edited AI Co-Constructed Portrait" style="width: 100%; max-width: 400px; height: auto; border-radius: 10px; box-shadow: var(--shadow-sm);">\n    <p style="margin-top: 0.75rem; font-weight: 600; font-size: 0.92rem; color: var(--text-primary);">Figure 2: Edited AI Co-Constructed Portrait</p>\n    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Refined iteration adjusting freckles, face shape, lips, eye hue, eyebrows, and lashes.</p>\n  </div>\n</div>\n\n## Process Notes\n\n1. **1st AI Co-Constructed Portrait (Figure 1)**:\n   - **Generation Prompt:**\n     > *"selfie of a 19 year old girl who is 125lbs and plays soccer at a D3 school has green/hazel eyes, blonde hair, blonde highlists, not much of a shape with eyebrows, a nose that fits her face size wise and is straight. with freckles on it"*\n   - Explored how descriptive tokens (age, collegiate sport division, hair color/highlights, eye color, eyebrow shape, nose proportions, and freckles) are synthesized into a cohesive visual representation of identity.\n2. **Edited AI Co-Constructed Portrait (Figure 2)**:\n   - **Iterative Edit Prompt:**\n     > *"make the freckles less prominent, a bit more of a round/oval shaped face, thinner lips and more greenish/blueish eyes,a bit bigger eyebrows, shorter eyelashes"*\n   - Applied targeted prompt corrections to steer the representation closer to authentic self-perception: softening freckle prominence, subtly rounding facial contours into an oval silhouette, adjusting lip thickness, shifting eye pigmentation to greenish/blueish, filling out eyebrows, and moderating eyelash length.\n3. **Critical Observations**: \n   - Examining the progression between the first generation and the edited version illustrates how user direction negotiates with algorithmic defaults to shape identity representation.\n\n## Reflection\n\n> **Reflect 3:** *What does “authenticity” mean when identity is co-constructed with AI?*\n\nWhen identity is being co-constructed with AI, the authenticity is not the same as just coming from yourself. When you are being authentic you are being true to yourself, and is coming from you. When AI is used to help portray your identity, you have to give the AI direction on what to know about your identity. This is where AI takes away the authenticity, because AI will create assumptions within where you may not be as specific. You are the one who can input the information you want AI to show your identity as, which can leave gaps for the AI to make assumptions. Although that doesn't mean you should tell AI to create a version of your identity you want to be perceived as, and not your true identity.\n\n## Attribution & AI Use\n\n- **Tools Deployed:** Generative AI Image Synthesis / Image-to-Image Diffusion.\n- **AI Prompt (Figure 1 – Initial Generation):** \`selfie of a 19 year old girl who is 125lbs and plays soccer at a D3 school has green/hazel eyes, blonde hair, blonde highlists, not much of a shape with eyebrows, a nose that fits her face size wise and is straight. with freckles on it\`\n- **AI Prompt (Figure 2 – Iterative Edit):** \`make the freckles less prominent, a bit more of a round/oval shaped face, thinner lips and more greenish/blueish eyes,a bit bigger eyebrows, shorter eyelashes\`\n- **What the Model Generated:** Initial synthetic portrait followed by re-rendered facial geometry, softened freckle distribution, adjusted eye hue, and revised eyebrow/lash morphology.\n- **Human Authorship & Critical Decision:** Formulating the initial descriptive attributes, identifying discrepancies between algorithmic assumptions and personal identity, and steering iterative prompt refinements toward authentic representation.`,
-    4: `# Week 4 – Make 2: Comic & Storytelling
+    3: `# Week 3 – Make 2: Selfie & Identity\n\n## The Artifact\n\nFor this week's Critical Make on **Selfie & Identity**, I explored how generative AI interprets, modifies, and co-constructs facial identity from a personal photographic reference.\n\n<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; text-align: center;">\n  <div style="background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: 14px; border: 1px solid var(--border-subtle);">\n    <img src="assets/images/week03-selfie-2.png" alt="1st AI Co-Constructed Portrait" style="width: 100%; max-width: 400px; height: auto; border-radius: 10px; box-shadow: var(--shadow-sm);">\n    <p style="margin-top: 0.75rem; font-weight: 600; font-size: 0.92rem; color: var(--text-primary);">Figure 1: 1st AI Co-Constructed Portrait</p>\n    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Generated using text prompt specifying age, sport, eye color, hair, and facial features.</p>\n  </div>\n\n  <div style="background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: 14px; border: 1px solid var(--border-subtle);">\n    <img src="assets/images/week03-selfie-1.jpg" alt="Edited AI Co-Constructed Portrait" style="width: 100%; max-width: 400px; height: auto; border-radius: 10px; box-shadow: var(--shadow-sm);">\n    <p style="margin-top: 0.75rem; font-weight: 600; font-size: 0.92rem; color: var(--text-primary);">Figure 2: Edited AI Co-Constructed Portrait</p>\n    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Refined iteration adjusting freckles, face shape, lips, eye hue, eyebrows, and lashes.</p>\n  </div>\n</div>\n\n## Process Notes\n\n1. **1st AI Co-Constructed Portrait (Figure 1)**:\n   - **Generation Prompt:**\n     > *"selfie of a 19 year old girl who is 125lbs and plays soccer at a D3 school has green/hazel eyes, blonde hair, blonde highlists, not much of a shape with eyebrows, a nose that fits her face size wise and is straight. with freckles on it"*\n   - Explored how descriptive tokens (age, collegiate sport division, hair color/highlights, eye color, eyebrow shape, nose proportions, and freckles) are synthesized into a cohesive visual representation of identity.\n2. **Edited AI Co-Constructed Portrait (Figure 2)**:\n   - **Iterative Edit Prompt:**\n     > *"make the freckles less prominent, a bit more of a round/oval shaped face, thinner lips and more greenish/blueish eyes,a bit bigger eyebrows, shorter eyelashes"*\n   - Applied targeted prompt corrections to steer the representation closer to authentic self-perception: softening freckle prominence, subtly rounding facial contours into an oval silhouette, adjusting lip thickness, shifting eye pigmentation to greenish/blueish, filling out eyebrows, and moderating eyelash length.\n3. **Critical Observations**: \n   - Examining the progression between the first generation and the edited version illustrates how user direction negotiates with algorithmic defaults to shape identity representation.\n\n## Reflection\n\n> **Reflect 3:** *What does “authenticity” mean when identity is co-constructed with AI?*\n\nWhen identity is being co-constructed with AI, the authenticity is not the same as just coming from yourself. When you are being authentic you are being true to yourself, and is coming from you. When AI is used to help portray your identity, you have to give the AI direction on what to know about your identity. This is where AI takes away the authenticity, because AI will create assumptions within where you may not be as specific. You are the one who can input the information you want AI to show your identity as, which can leave gaps for the AI to make assumptions. Although that doesn't mean you should tell AI to create a version of your identity you want to be perceived as, and not your true identity.\n\n## Attribution & AI Use\n\n- **Tools Deployed:** Generative AI Image Synthesis / Image-to-Image Diffusion.\n- **AI Prompt (Figure 1 – Initial Generation):** \`selfie of a 19 year old girl who is 125lbs and plays soccer at a D3 school has green/hazel eyes, blonde hair, blonde highlists, not much of a shape with eyebrows, a nose that fits her face size wise and is straight. with freckles on it\`\n- **AI Prompt (Figure 2 – Iterative Edit):** \`make the freckles less prominent, a bit more of a round/oval shaped face, thinner lips and more greenish/blueish eyes,a bit bigger eyebrows, shorter eyelashes\`\n- **What the Model Generated:** Initial synthetic portrait followed by re-rendered facial geometry, softened freckle distribution, adjusted eye hue, and revised eyebrow/lash morphology.\n- **Human Authorship & Critical Decision:** Formulating the initial descriptive attributes, identifying discrepancies between algorithmic assumptions and personal identity, and steering iterative prompt refinements toward authentic representation.`,
+    4: `# Week 4 – Make 3: Comic & Storytelling
 
 ## The Artifact
 
@@ -301,9 +351,9 @@ For this week's Critical Make on **Comic & Storytelling**, I created a 6-panel s
 - **Creative Direction & Human Authorship:** Scripting panel dialogue, designing the narrative progression, establishing character roles, and curating athletic authenticity.
 `,
 
-    5: `# Week 5 – Make 3: GIF & Remix Culture\n\n## The Artifact\n\nFor this week's Critical Make on **GIF & Remix Culture**, I created and remixed an animated micro-loop exploring athletic motion, visual stylization, and repetition.\n\n<div style="text-align: center; margin: 2rem auto; max-width: 580px; background: var(--bg-surface-subtle); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border-subtle);">\n  <img src="assets/images/download.gif" alt="Animated GIF: Soccer players sprinting and dribbling across the field" style="width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow-md);">\n  <p style="margin-top: 0.85rem; font-weight: 600; font-size: 0.95rem; color: var(--text-primary);">Figure 1: Animated Soccer Sprint Loop</p>\n  <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">A dynamic micro-animation loop translating athletic momentum and soccer gameplay into stylized animation.</p>\n</div>\n\n## Process Notes\n\n1. **Concept & Visual Theme**:\n   - Building upon my personal athletic background as a collegiate soccer player (explored in Week 3's Identity Make), I chose to translate the fast-paced energy of a match into a looping animated GIF.\n2. **Animation Mechanics & Loop Design**:\n   - Focused on the rhythm of the sprint cycle, the cadence of the ball dribble, and the parallax motion of teammates tracking back in the stadium environment.\n   - Tuned the loop transition so the running cycle seamlessly cycles without jarring frame breaks.\n3. **Remix & Cultural Context**:\n   - The GIF format occupies a unique position in digital culture—straddling the boundary between cinema, meme culture, and vernacular web art.\n\n## Reflection\n\n> **Reflect 5:** *How does AI alter authorship and remix culture? Who owns AI-made art?*\n\n*(Add your reflection response to this prompt here or in reflections/week05.md)*\n\n## Attribution & AI Use\n\n- **Tools Deployed:** Animation synthesis & digital media GIF loop creation.\n- **Media Asset:** \`assets/images/download.gif\` (480x310 animated GIF).\n- **Creative Direction:** Athletic soccer sprint theme, character design, and looping tempo.`
+    5: `# Week 5 – Make 4: GIF & Remix Culture\n\n## The Artifact\n\nFor this week's Critical Make on **GIF & Remix Culture**, I created and remixed an animated micro-loop exploring athletic motion, visual stylization, and repetition.\n\n<div style="text-align: center; margin: 2rem auto; max-width: 580px; background: var(--bg-surface-subtle); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border-subtle);">\n  <img src="assets/images/download.gif" alt="Animated GIF: Soccer players sprinting and dribbling across the field" style="width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow-md);">\n  <p style="margin-top: 0.85rem; font-weight: 600; font-size: 0.95rem; color: var(--text-primary);">Figure 1: Animated Soccer Sprint Loop</p>\n  <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">A dynamic micro-animation loop translating athletic momentum and soccer gameplay into stylized animation.</p>\n</div>\n\n## Process Notes\n\n1. **Concept & Visual Theme**:\n   - Building upon my personal athletic background as a collegiate soccer player (explored in Week 3's Identity Make), I chose to translate the fast-paced energy of a match into a looping animated GIF.\n2. **Animation Mechanics & Loop Design**:\n   - Focused on the rhythm of the sprint cycle, the cadence of the ball dribble, and the parallax motion of teammates tracking back in the stadium environment.\n   - Tuned the loop transition so the running cycle seamlessly cycles without jarring frame breaks.\n3. **Remix & Cultural Context**:\n   - The GIF format occupies a unique position in digital culture—straddling the boundary between cinema, meme culture, and vernacular web art.\n\n## Reflection\n\n> **Reflect 5:** *How does AI alter authorship and remix culture? Who owns AI-made art?*\n\n*(Add your reflection response to this prompt here or in reflections/week05.md)*\n\n## Attribution & AI Use\n\n- **Tools Deployed:** Animation synthesis & digital media GIF loop creation.\n- **Media Asset:** \`assets/images/download.gif\` (480x310 animated GIF).\n- **Creative Direction:** Athletic soccer sprint theme, character design, and looping tempo.`
 ,
-    6: `# Week 6 – Make 4: Text & Distant Reading
+    6: `# Week 6 – Make 5: Text & Distant Reading
 
 ## The Artifact
 
@@ -340,7 +390,7 @@ For this week's Critical Make on **Text & Distant Reading**, I conducted a compu
 - **Methodological Approach:** Algorithmic distant reading, corpus linguistics, and semantic network graphing.
 `,
 
-    7: `# Week 7 – Make 5: Mapping AI Worlds
+    7: `# Week 7 – Make 6: Mapping AI Worlds
 
 ## The Artifact
 
@@ -376,6 +426,81 @@ For this week's Critical Make on **Mapping AI Worlds**, I created an interactive
 - **Tools Deployed:** [Google My Maps](https://www.google.com/maps/d/) (Interactive Cartography & Counter-Mapping).
 - **Map Link:** [Google My Maps – Mapping AI Worlds](https://www.google.com/maps/d/u/0/edit?mid=10VlqxGq8tjQGY3zdKD02TIQY0DA6EFM&ll=5.585036842030675%2C-0.7199999999999989&z=2)
 - **Methodological Approach:** Critical counter-mapping, supply chain transparency, spatial political economy.
+`,
+
+    8: `# Week 8 – Make 7: Networks of Knowledge & Power
+
+## The Artifact
+
+For this week's Critical Make on **Networks of Knowledge & Power**, I created an interactive network visualization titled **"Networks of Knowledge & Power: Who Shapes the AI Ethics Debate?"**, mapping **28 entities** and **42 relationships** across competing camps in contemporary AI governance and ethics.
+
+<div style="text-align: center; margin: 2rem auto; max-width: 780px; background: var(--bg-surface-subtle); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
+  <div style="width: 100%; overflow: hidden; border-radius: 10px; border: 1px solid var(--border-subtle); background: #ffffff;">
+    <iframe style="width: 100%; min-width: 320px; height: 680px; border: none; display: block;" src="makes/network/index.html" title="Networks of Knowledge & Power: AI Ethics Debate" loading="lazy"></iframe>
+  </div>
+  <p style="margin-top: 0.85rem; font-weight: 600; font-size: 0.95rem; color: var(--text-primary);">Figure 1: Networks of Knowledge &amp; Power — Who Shapes the AI Ethics Debate?</p>
+  <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 0.85rem 0;">Interactive network diagram contrasting the camp around Timnit Gebru and the <em>Stochastic Parrots</em> co-authors with signatories of the FLI Pause Letter and CAIS Extinction-Risk Statement.</p>
+  <a href="makes/network/index.html" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.88rem; padding: 0.5rem 1.05rem; text-decoration: none; display: inline-block;">🌐 Open Full Network Page &rarr;</a>
+</div>
+
+Direct page link: [Open Networks of Knowledge & Power](makes/network/index.html)
+
+## Process Notes
+
+1. **Entity & Relationship Mapping**:
+   - Cataloged 28 entities spanning researchers (\`Timnit Gebru\`, \`Emily M. Bender\`, \`Margaret Mitchell\`, \`Joy Buolamwini\`, \`Kate Crawford\`, \`Meredith Whittaker\`, \`Yoshua Bengio\`, \`Geoffrey Hinton\`, \`Nick Bostrom\`), lab executives (\`Sam Altman\`, \`Demis Hassabis\`, \`Dario Amodei\`, \`Elon Musk\`), publications/statements (\`On the Dangers of Stochastic Parrots\`, \`Gender Shades\`, \`FLI Pause Letter (2023)\`, \`CAIS Extinction-Risk Statement (2023)\`), organizations, and companies.
+2. **Visual & Accessibility Encoding**:
+   - Distinguished node roles using shapes (circles for people, squares for publications/statements, diamonds for organizations/venues/institutions, triangles for companies) and differentiated relationship types via line style and thickness (disagreement, authorship/citation/signing, collaboration, and institutional ties).
+   - Included full accessible SVG titles/descriptions plus complete collapsible HTML tables of all 42 relationships and 28 entities so all information is readable without relying solely on visual inspection.
+
+## Reflection
+
+> **Reflect 8:** *Who is visible/invisible in AI networks? How does visualization reveal or obscure power?*
+
+*(Add your reflection response to this prompt here or in reflections/week08.md)*
+
+## Attribution & AI Use
+
+- **Tools Deployed:** Semantic HTML5, accessible inline SVG graph visualization, and tabular data encoding.
+- **Interactive Page:** [makes/network/index.html](makes/network/index.html)
+- **Methodological Approach:** Critical network analysis, institutional tie mapping, and accessible data representation.
+`,
+
+    10: `# Week 10 – Make 9: Games & Play
+
+## The Artifact
+
+For this week's Critical Make on **Games & Play**, I created an interactive branching narrative game in **Twine**, exploring procedural storytelling, player agency, and choice-driven rules.
+
+<div style="text-align: center; margin: 2rem auto; max-width: 680px; background: var(--bg-surface-subtle); padding: 1.75rem 1.5rem; border-radius: 14px; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
+  <div style="font-size: 2.5rem; margin-bottom: 0.75rem;">🎮</div>
+  <h3 style="margin: 0 0 0.5rem 0; color: var(--text-primary);">Interactive Twine Story</h3>
+  <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0 auto 1.25rem; max-width: 520px;">
+    Launch the playable Twine interactive fiction project in a new tab to explore its passages, branching paths, and narrative choices.
+  </p>
+  <a href="https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.92rem; padding: 0.6rem 1.25rem; text-decoration: none; display: inline-block;">🎮 Play Twine Story &rarr;</a>
+</div>
+
+Direct link: [Play Twine Story on Twinery](https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play)
+
+## Process Notes
+
+1. **Interactive Fiction & Branching Design**:
+   - Built a choice-based interactive narrative in Twine, structuring connected passages where player selections alter the trajectory and tone of the story.
+2. **Rules, Agency & Procedural Play**:
+   - Designed decision nodes to examine how rule systems frame player freedom versus constrained algorithmic paths.
+
+## Reflection
+
+> **Reflect 10:** *How does AI change our relationship to play, rules, and narrative?*
+
+*(Add your reflection response to this prompt here or in reflections/week10.md)*
+
+## Attribution & AI Use
+
+- **Tools Deployed:** [Twine](https://twinery.org/) (Interactive Fiction & Hypertext Storytelling).
+- **Playable Link:** [Twine Story](https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play)
+- **Methodological Approach:** Hypertext narrative design, branching choice architecture, and critical play.
 `
   },
 
@@ -503,7 +628,7 @@ For this week's Critical Make on **Mapping AI Worlds**, I created an interactive
         role: "Lead Creator & Developer",
         date: "Fall 2026",
         highlights: [
-          "Developed an interactive digital humanities portfolio housing 12 critical making projects and 13 weekly scholarly reflections.",
+          "Developed an interactive digital humanities portfolio housing 13 critical making projects and 14 weekly scholarly reflections.",
           "Engineered a dual-theme pastel design system featuring an accessible dark mode and offline zero-dependency architecture.",
           "Implemented an interactive AI Use Log tracking generative prompts, machine suggestions, and human scholarly agency."
         ]

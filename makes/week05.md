@@ -1,4 +1,4 @@
-# Week 5 – Make 3: GIF & Remix Culture
+# Week 5 – Make 4: GIF & Remix Culture
 
 ## The Artifact
 

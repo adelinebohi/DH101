@@ -1,4 +1,4 @@
-# Week 6 – Make 4: Text & Distant Reading
+# Week 6 – Make 5: Text & Distant Reading
 
 ## The Artifact
 

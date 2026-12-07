@@ -1,4 +1,4 @@
-# Week 3 – Make 1: Selfie & Identity
+# Week 3 – Make 2: Selfie & Identity
 
 ## The Artifact
 
