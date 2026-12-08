@@ -5,48 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sustainability &amp; Ethics | AI &amp; Ecology</title>
 <style>
-:root{--bg:#f6f3ec;--ink:#1d2a24;--muted:#5a665f;--accent:#1f6f4a;--warn:#b5471f;--card:#fffdf8;--line:#d9d3c4}
+:root{--bg:#FBF9F6;--ink:#2B2836;--muted:#605a70;--accent:#6957A4;--warn:#B03E55;--card:#fff;--line:#DCD6F7;--soft:#F1EFFB;--off:#ECE8F4}
+[data-theme=dark]{--bg:#12111A;--ink:#F5F3FA;--muted:#AEA8C2;--accent:#B8A6F6;--warn:#FFA2B5;--card:#1B1927;--line:#39344F;--soft:#201E2E;--off:#302c42}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
-header{background:var(--ink);color:#f6f3ec;padding:2.5rem 1.25rem 1.5rem}
+header{background:var(--soft);color:var(--ink);padding:2.5rem 1.25rem 1.5rem}
 header .in,main,footer{max-width:900px;margin:0 auto}
 header h1{margin:.2rem 0;font-size:2.2rem;line-height:1.15}
-header p{margin:.4rem 0;color:#cfd8d2}
-nav{background:#14201a;position:sticky;top:0;z-index:5}
+header p{margin:.4rem 0;color:var(--muted)}
+nav{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 nav ul{list-style:none;margin:0 auto;padding:0;max-width:900px;display:flex;flex-wrap:wrap}
-nav a{display:block;color:#f6f3ec;padding:.75rem 1rem;text-decoration:none;font:600 .9rem system-ui,sans-serif}
-nav a:hover{background:#25382e}
+nav a{display:block;color:var(--accent);padding:.75rem 1rem;text-decoration:none;font:600 .9rem system-ui,sans-serif}
+nav a:hover{background:var(--soft)}
 main{padding:1rem 1.25rem 3rem}
 section{margin:2.5rem 0}
 h2{font-size:1.6rem;border-bottom:2px solid var(--line);padding-bottom:.3rem}
 h3{font-size:1.15rem;margin-bottom:.2rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.25rem}
 .sans{font-family:system-ui,sans-serif}
 .big{font:700 3rem/1 system-ui,sans-serif;color:var(--warn)}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.75rem;margin:1rem 0}
 .row .card{text-align:center}.row .n{font:700 1.9rem system-ui,sans-serif;color:var(--accent)}.row .l{font:.85rem system-ui,sans-serif;color:var(--muted)}
 #grid{display:grid;grid-template-columns:repeat(40,1fr);gap:3px;margin:1rem 0}
 #grid span{aspect-ratio:1;border-radius:2px;background:var(--warn)}
-#grid span.off{background:#e4dfd1}
+#grid span.off{background:var(--off)}
 .ctl{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}
-.ctl button{font:600 .9rem system-ui,sans-serif;padding:.5rem .9rem;border:2px solid var(--ink);background:#fff;border-radius:999px;cursor:pointer}
-.ctl button[aria-pressed=true]{background:var(--ink);color:#fff}
-.bar{height:26px;background:#e4dfd1;border-radius:4px;margin:.2rem 0 .8rem;position:relative;overflow:hidden}
+.ctl button{font:600 .9rem system-ui,sans-serif;padding:.5rem .9rem;border:2px solid var(--accent);background:var(--card);color:var(--ink);border-radius:999px;cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--accent);color:var(--card)}
+.bar{height:26px;background:var(--off);border-radius:4px;margin:.2rem 0 .8rem;position:relative;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--accent);min-width:2px}
 .bar b{position:absolute;left:8px;top:2px;font:600 .85rem system-ui,sans-serif;color:#fff;mix-blend-mode:normal;text-shadow:0 0 3px #000}
 table{border-collapse:collapse;width:100%;font:.9rem system-ui,sans-serif}
 th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
-th{background:#ece7d9}
+th{background:var(--soft)}
+.scroll{overflow-x:auto}
 label{font:600 .9rem system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;margin:.4rem 0;align-items:center}
 input[type=number]{width:5.5rem;padding:.3rem;font-size:1rem}
-.fill{background:#fff3c4;padding:0 .25rem;border-radius:3px}
 .note{font:.85rem system-ui,sans-serif;color:var(--muted)}
 footer{padding:1.5rem 1.25rem 3rem;color:var(--muted);font:.85rem system-ui,sans-serif}
 @media (max-width:600px){#grid{grid-template-columns:repeat(28,1fr)}header h1{font-size:1.7rem}}
+.row .card ul{text-align:left;padding-left:1.1rem}.row .card h3{text-align:left}
 </style>
+<script>try{var t=localStorage.getItem('dh101-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -56,18 +59,21 @@ footer{padding:1.5rem 1.25rem 3rem;color:var(--muted);font:.85rem system-ui,sans
 <p>Making the carbon cost of training one AI model, and using it, visible.</p>
 </div></header>
 <nav aria-label="Page sections"><ul>
+<li><a href="index.html#makes?week=12">&larr; DH 101 site</a></li>
 <li><a href="#viz">The Visualization</a></li>
 <li><a href="#research">My Research</a></li>
 <li><a href="#sources">Data Sources</a></li>
 <li><a href="#reflection">Personal Reflection</a></li>
 <li><a href="#systemic">Systemic vs. Individual</a></li>
+<li><a href="#documentation">Documentation</a></li>
+<li><a href="#statement">Artist Statement</a></li>
 </ul></nav>
 
 <main id="main">
 
 <section id="viz" aria-labelledby="viz-h">
 <h2 id="viz-h">One training run, made physical</h2>
-<p>Training GPT-3 produced about <strong>552 metric tons of CO<sub>2</sub>e</strong> (Patterson et al., 2021). A ton is hard to picture, so each square below is <strong>one passenger's round-trip-equivalent flight from New York to London (about 0.986 t each)</strong>. There are roughly 560 of them.</p>
+<p>Training GPT-3 produced about <strong>552 metric tons of CO<sub>2</sub>e</strong> (Patterson et al., 2021). A ton is hard to picture, so you can compare it below. In the first view, each square is <strong>one passenger's New York&ndash;London flight (about 0.986 t)</strong>, and there are 560 of them.</p>
 
 <div class="card">
 <div class="ctl" role="group" aria-label="Choose a comparison">
@@ -83,72 +89,67 @@ footer{padding:1.5rem 1.25rem 3rem;color:var(--muted);font:.85rem system-ui,sans
 
 <div class="row" aria-label="Key equivalents for 552 tons">
 <div class="card"><div class="n">~560</div><div class="l">NYC&ndash;London flights (one passenger each)</div></div>
-<div class="card"><div class="n">~119</div><div class="l">passenger cars driven for a year (EPA: 4.63 t/yr)</div></div>
+<div class="card"><div class="n">~129</div><div class="l">passenger cars driven for a year (EPA: 4.29 t/yr)</div></div>
 <div class="card"><div class="n">~11.5</div><div class="l">average US households' annual footprint (48 t/yr)</div></div>
 <div class="card"><div class="n">~9,200</div><div class="l">tree seedlings grown for 10 years (EPA: 0.06 t each)</div></div>
 </div>
 
 <h3>And one chat message?</h3>
-<p>The per-query number is the most contested figure in this whole topic. The assignment sheet suggested ~4.55 g CO<sub>2</sub> per ChatGPT query; newer measurements point far lower. Estimates below convert energy to CO<sub>2</sub> using an assumed US grid average of about 0.37 kg CO<sub>2</sub>/kWh (my assumption, not a sourced figure for any specific data center).</p>
+<p>The per-query number is the most contested figure in this whole topic. The assignment sheet suggested ~4.55 g CO<sub>2</sub> per ChatGPT query; newer estimates are far lower. Estimates below convert energy to CO<sub>2</sub> using an assumed US grid average of about 0.37 kg CO<sub>2</sub>/kWh (my assumption, not a sourced figure for any specific data center). Google's number is its own reported CO<sub>2</sub> figure, not my conversion.</p>
 <div class="card" id="qbars"></div>
 <p class="note">The takeaway is not "one query is harmless." It is that the per-query number is tiny and the number of queries is enormous. At 0.3 Wh, about 5 billion queries equal one GPT-3 training run, a volume a popular chatbot can reach quickly. Newer reasoning models also cost much more per query than a plain text answer.</p>
 </section>
 
 <section id="research" aria-labelledby="r-h">
 <h2 id="r-h">My Research</h2>
-<p><strong>Track A: Carbon.</strong> I started from the assignment's figures and checked each one against its source. Three things stood out.</p>
+<p><strong>Track A: Carbon.</strong> I started from the assignment's figures and compared them with published research. Three things stood out.</p>
 <ul>
 <li><strong>Training is measurable, but only after the fact.</strong> Patterson et al. estimated GPT-3's training at 552 t CO<sub>2</sub>e (about 1.29 GWh). Their main finding is that the model design, the chip and where the data center sits can change a model's footprint by 100&ndash;1,000&times;. The same paper also corrected an earlier estimate for one neural-architecture search by about 88&times;. Even published numbers get revised.</li>
 <li><strong>The "5 cross-country flights" comparison on the assignment sheet doesn't hold up for passengers.</strong> Using the sheet's own 986 kg per passenger flight, 552 t is about 560 single-passenger NYC&ndash;London flights, not 5. I couldn't tell where the "5" came from.</li>
 <li><strong>Inference may matter more than training.</strong> Training happens once; queries happen billions of times. But companies publish little, so outsiders estimate.</li>
 </ul>
-<p>Crawford's <em>Atlas of AI</em> frames why this matters: "the cloud" is a metaphor that hides mines, power plants and cooling systems. Carbon is only one of the costs. Water for cooling is another. Google reported consuming roughly 7&ndash;8 billion gallons across its data centers in 2024, with the exact figure varying by report. Mining and e-waste are others, and they fall hardest on places far from the people using the tools.</p>
+<p>Crawford's <em>Atlas of AI</em> frames why this matters: "the cloud" is a metaphor that hides mines, power plants and cooling systems. Carbon is only one of the costs. Water for cooling is another. Google says it replenished 4.5 billion gallons in 2024, about 64% of its freshwater consumption, which puts consumption near 7 billion gallons. Mining and e-waste are others, and they fall hardest on places far from the people using the tools.</p>
 </section>
 
 <section id="sources" aria-labelledby="s-h">
 <h2 id="s-h">Data Sources</h2>
-<table>
+<div class="scroll"><table>
 <caption class="sans" style="text-align:left;font-size:.85rem;color:var(--muted)">Figures used on this page and where they came from</caption>
 <thead><tr><th scope="col">Figure</th><th scope="col">Value</th><th scope="col">Source</th></tr></thead>
 <tbody>
-<tr><td>GPT-3 training emissions</td><td>552 t CO<sub>2</sub>e (~1.29 GWh)</td><td>Patterson, D. et al. (2021). <em>Carbon Emissions and Large Neural Network Training.</em> arXiv:2104.10350.</td></tr>
-<tr><td>Energy per ChatGPT query</td><td>~0.3 Wh (GPT-4o, typical text query); older estimate 2.9&ndash;3 Wh</td><td>Epoch AI (2025), "How much energy does ChatGPT use?"; Alex de Vries (2023), <em>Joule</em>.</td></tr>
+<tr><td>GPT-3 training emissions</td><td>552 t CO<sub>2</sub>e (~1.29 GWh)</td><td>Patterson, D. et al. (2021). <em>Carbon Emissions and Large Neural Network Training.</em> <a href="https://arxiv.org/abs/2104.10350">arXiv:2104.10350</a>.</td></tr>
+<tr><td>Energy per ChatGPT query</td><td>~0.3 Wh (GPT-4o, typical text query); older estimate 2.9&ndash;3 Wh</td><td>Epoch AI (2025), "<a href="https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use">How much energy does ChatGPT use?</a>"; Alex de Vries (2023), <em>Joule</em>.</td></tr>
 <tr><td>Per-query CO<sub>2</sub> on assignment sheet</td><td>~4.55 g (as given)</td><td>Course assignment sheet; I could not trace it to a primary source and treat it as an upper bound.</td></tr>
-<tr><td>Google median text prompt</td><td>0.24 Wh, 0.03 g CO<sub>2</sub>e</td><td>Google (Aug 2025), as reported in secondary summaries; I did not check the original report.</td></tr>
+<tr><td>Google median text prompt</td><td>0.24 Wh, 0.03 g CO<sub>2</sub>e</td><td>Google Cloud (Aug 2025), <a href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference">Measuring the environmental impact of AI inference</a>.</td></tr>
 <tr><td>US household footprint</td><td>~48 t CO<sub>2</sub>/yr</td><td>Course assignment sheet (not independently verified).</td></tr>
 <tr><td>NYC&ndash;London flight</td><td>~986 kg CO<sub>2</sub> per passenger</td><td>Course assignment sheet (not independently verified).</td></tr>
-<tr><td>Car and tree equivalents</td><td>4.63 t/vehicle-year; 0.06 t per seedling over 10 yr</td><td>US EPA, Greenhouse Gas Equivalencies Calculator and its calculations reference. Factors shift slightly by year.</td></tr>
-<tr><td>Google data-center water</td><td>~7&ndash;8 billion gal consumed (2024)</td><td>Google Environmental Reports (2024, 2025), via news coverage; reports differ by year and by consumption vs. withdrawal.</td></tr>
+<tr><td>Car and tree equivalents</td><td>4.29 t/vehicle-year; 0.06 t per seedling over 10 yr; about 0.39 kg/mile</td><td>US EPA, <a href="https://epa.gov/energy/greenhouse-gas-equivalencies-calculator-revision-history">Equivalencies Calculator revision history</a>. Factors change between versions.</td></tr>
+<tr><td>Google water use</td><td>4.5 billion gal replenished, ~64% of consumption (2024)</td><td>Google, <a href="https://www.sustainability.google/google-2025-environmental-report/">2025 Environmental Report</a>. Total is my calculation.</td></tr>
 <tr><td>Grid carbon intensity</td><td>0.37 kg/kWh (assumed)</td><td>My own rough assumption for a US average, for illustration.</td></tr>
 <tr><td>Framework</td><td>Extraction, "the cloud" metaphor</td><td>Crawford, K. (2021). <em>Atlas of AI.</em> Yale University Press.</td></tr>
-</tbody></table>
+</tbody></table></div>
 </section>
 
 <section id="reflection" aria-labelledby="p-h">
 <h2 id="p-h">Personal Reflection</h2>
-<p class="note">Highlighted text is a draft placeholder. Replace it with your own real habits and decisions before submitting.</p>
-
 <h3>My AI use habits</h3>
-<p>In a typical week I use AI to help me understand concepts, organize my work, and create plans for myself. The audit below shows what that adds up to.</p>
-
+<p>I use AI to help me organize my plans, explain things, summarize articles, and solve or understand concepts. I use Claude the most. I make about 4 graphs a week with AI, and I have made 1 AI video ever.</p>
 <div class="card" id="audit">
-<p class="sans" style="margin-top:0"><strong>Weekly AI audit</strong> <span class="note">(starting numbers are examples; enter your own)</span></p>
-<label>Text chats per week <input type="number" id="a_chat" min="0" value="70"></label>
-<label>Images generated per week <input type="number" id="a_img" min="0" value="5"></label>
-<label>Short AI videos/songs per week <input type="number" id="a_vid" min="0" value="1"></label>
-<p class="note">Per-use assumptions (rough, widely uncertain): text chat 0.3 Wh; image 3 Wh; video/song 100 Wh. Grid 0.37 kg/kWh. Chat and image values are in line with published ranges; the video/song value is my rough placeholder.</p>
+<p class="sans" style="margin-top:0"><strong>Weekly AI audit</strong> <span class="note">(change the numbers to try your own)</span></p>
+<label>Text chats per week <input type="number" id="a_chat" min="0" value="50"></label>
+<label>Graphs or images per week <input type="number" id="a_img" min="0" value="4"></label>
+<label>AI videos per week (I have made 1 ever) <input type="number" id="a_vid" min="0" value="0"></label>
+<p class="note">Per-use assumptions (rough, widely uncertain): text chat 0.3 Wh; image 3 Wh; video 100 Wh. Grid 0.37 kg/kWh. Chat and image values (graphs counted as images) are in line with published ranges; the video value is my rough placeholder.</p>
 <p class="sans"><strong id="a_out"></strong></p>
 <div id="a_cmp"></div>
 </div>
 
 <h3>Estimated impact</h3>
-<p>By my own audit, my weekly AI use comes to about 38 Wh and 14 g of CO<sub>2</sub>. That is a small amount compared with the energy involved in everyday life, like the food I eat and the driving I do. A small number doesn't mean no impact. It means my individual use is not where most of the carbon sits.</p>
-
+<p>Assuming about 50 text chats a week (a rough guess, not a tracked count) plus 4 graphs, my use is about 27 Wh, or roughly 10 g of CO2 a week and about half a kilogram a year. My one video adds a one-time amount of very roughly 37 g. These are estimates with large uncertainty.</p>
 <h3>What I'm willing to change</h3>
-<p><span class="fill">[Examples to adapt: skip AI for tasks a search or my own notes handle fine; avoid image/video generation for fun; keep prompts short and not re-run them; choose smaller models when available.]</span></p>
-
-<h3>What I can't or won't change</h3>
-<p><span class="fill">[Be honest: e.g., tools my classes or job expect me to use, accessibility or time pressure, the fact that I can't see which data center runs my query or what powers it.]</span></p>
+<p>I want to do my own organizing and thinking instead of continuously asking AI to organize for me. When I do use it, I want to check whether my question or answer is correct, or say exactly where I am confused and ask for more explanation, so that I actually learn.</p>
+<h3>What I won't change, and why</h3>
+<p>I will keep using AI to explain concepts I don't understand, because that is where it helps me learn. I also can't see which data center answers me or what powers it, so I can't control that part by myself.</p>
 </section>
 
 <section id="systemic" aria-labelledby="sy-h">
@@ -167,6 +168,20 @@ footer{padding:1.5rem 1.25rem 3rem;color:var(--muted);font:.85rem system-ui,sans
 </div>
 <p><strong>Who is responsible?</strong> Mostly the companies that build and deploy these systems and the governments that permit and regulate them, because they control model design, chips, location and disclosure. Users share a smaller, real responsibility: the demand we create and the pressure we can apply. Framing this as personal guilt would repeat the "cloud" move that hides the material system. The honest answer to "is AI sustainable?" is that nobody outside the companies can say for sure, because the data is not public.</p>
 </section>
+
+<section id="documentation" aria-labelledby="d-h">
+<h2 id="d-h">Research Documentation</h2>
+<p><strong>Sources.</strong> I built this around Patterson et al. (2021) for the training footprint of GPT-3, Epoch AI (2025) and Google (2025) for the cost of a single text prompt, de Vries (2023) for the older, higher estimate, and the US EPA equivalency factors to turn tons into cars and trees. Google's 2025 Environmental Report gave me a sense of water use, and Kate Crawford's <em>Atlas of AI</em> gave me the frame: "the cloud" is physical infrastructure that depends on extraction. The flight and household figures come from the assignment sheet.</p>
+<p><strong>Hardest data to find.</strong> The cost of one query was the hardest. Companies share little, and the numbers I found range from about 0.03 grams of CO2 for Google's median Gemini prompt to the 4.55 grams listed on the assignment sheet, which I could not trace to a primary source. That is more than a hundredfold gap. I also found no figure I trusted for AI video, so the value in my audit is a rough placeholder that should not be treated as a finding. I did not find a per-query number measured for Claude, the tool I use most.</p>
+<p><strong>Uncertainties.</strong> The GPT-3 number is an estimate made after training, and it describes an older model, so it says little about today's larger systems. Per-query estimates depend on the model, the length of the answer, the hardware, and the electricity grid. My conversion to CO2 assumes about 0.37 kg per kilowatt-hour, which is my own simplification. Google's low figure counts its clean energy purchases, which lowers the carbon total. My weekly use is a guess from memory, not a tracked log. For these reasons, I read every number here as a sense of scale rather than an exact measurement. Better public reporting from AI companies would let me replace these estimates with real data.</p>
+</section>
+
+<section id="statement" aria-labelledby="a-h">
+<h2 id="a-h">Artist Statement</h2>
+<p>The environmental cost that concerns me most is the one that is hidden. When I ask AI to explain a concept, nothing on my screen shows a power plant, a cooling system, or a mine. My visualization tries to undo that by turning one training run, 552 metric tons of CO2, into things I can picture: about 560 passengers flying from New York to London, or about 129 gas cars driven for a year. One of my prompts looks tiny beside that. What worries me is that billions of tiny prompts are not tiny, and most of us cannot see the total.</p>
+<p>Can AI be sustainable? I think it could become more sustainable, but I cannot honestly say it is now. It would take companies reporting energy, carbon, and water for each model and data center, new clean power to match new demand, careful choices about where data centers are built, and protection for the communities near mines, data centers, and e-waste sites.</p>
+<p>My responsibility is smaller than a company's, but it is real. I use AI to understand ideas, summarize articles, and organize my plans. I want to organize more on my own and save AI for moments when I am truly confused or want to check my thinking. That will not fix the system, but it keeps the thinking mine. I also have a responsibility to ask questions, including of my school and the companies whose tools I use, about what those tools cost the planet.</p>
+</section>
 </main>
 <footer>AI &amp; Ecology project &middot; Track A. All figures estimates; see Data Sources for uncertainties.</footer>
 
@@ -174,7 +189,7 @@ footer{padding:1.5rem 1.25rem 3rem;color:var(--muted);font:.85rem system-ui,sans
 const G=document.getElementById('grid');
 const M={
  flights:{n:560,per:'0.986 t',lab:'~560 passenger flights NYC→London (1 square ≈ 1 flight)',note:'552 ÷ 0.986 = ~560. Flight figure from assignment sheet.',sq:1},
- cars:{n:119,per:'4.63 t',lab:'~119 cars driven for one year (1 square = 1 car-year)',note:'552 ÷ 4.63 (EPA) = ~119.',sq:1},
+ cars:{n:129,per:'4.29 t',lab:'~129 cars driven for one year (1 square = 1 car-year)',note:'552 ÷ 4.29 (EPA) = ~129.',sq:1},
  homes:{n:11.5,per:'48 t',lab:'~11.5 average US households’ yearly footprint (1 square = 1 household-year)',note:'552 ÷ 48 = 11.5. The 48 t figure is from the assignment sheet.',sq:1},
  trees:{n:9200,per:'0.06 t',lab:'~9,200 tree seedlings grown for 10 years (1 square = 20 seedlings)',note:'552 ÷ 0.06 (EPA) = 9,200 seedlings, i.e. ~92,000 tree-years.',sq:20}
 };
@@ -198,7 +213,7 @@ draw('flights');
 const GRID=0.37; // kg/kWh assumption
 const Q=[['Google median prompt (Google, 2025)',0.03],['Typical GPT-4o text query, 0.3 Wh (Epoch AI)',0.3*GRID],['Older estimate, 2.9 Wh (de Vries 2023)',2.9*GRID],['Assignment sheet figure',4.55]];
 const mx=4.55;
-document.getElementById('qbars').innerHTML=Q.map(([l,g])=>`<div class="sans" style="font-size:.9rem">${l}</div><div class="bar" role="img" aria-label="${l}: ${g.toFixed(2)} grams CO2"><i style="width:${Math.max(g/mx*100,1)}%"></i><b>${g.toFixed(2)} g CO₂</b></div>`).join('');
+document.getElementById('qbars').innerHTML=Q.map(([l,g])=>`<div class="sans" style="font-size:.9rem">${l}: <strong>${g.toFixed(2)} g CO₂</strong></div><div class="bar" role="img" aria-label="${l}: ${g.toFixed(2)} grams CO2"><i style="width:${Math.max(g/mx*100,1)}%"></i></div>`).join('');
 
 // audit
 function audit(){
@@ -206,7 +221,7 @@ function audit(){
  const wh=c*0.3+i*3+v*100, g=wh/1000*GRID*1000; // grams
  const yr=g*52/1000; // kg/yr
  a_out.textContent=`≈ ${wh.toFixed(0)} Wh and ${g.toFixed(0)} g CO₂ per week (≈ ${yr.toFixed(1)} kg CO₂ per year).`;
- const car=g/403.6; // 0.4036 kg/mile EPA -> miles/week
+ const car=g/393; // 0.4036 kg/mile EPA -> miles/week
  const flight=yr/986*100;
  a_cmp.innerHTML=`<p class="sans" style="font-size:.9rem">That equals about <strong>${car.toFixed(2)} miles</strong> in an average gas car each week. Over a year it is <strong>${flight.toFixed(1)}%</strong> of one NYC→London flight.</p>`;
 }

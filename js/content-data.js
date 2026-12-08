@@ -147,6 +147,8 @@ const DH101_DATA = {
       pastelColor: "mint",
       prompt: "Is AI sustainable? What ecological trade-offs are we willing to accept?",
       artifactOverview: "Carbon, megawatt, and water consumption accounting for model inference cycles.",
+      externalUrl: "sustainability-ethics.html",
+      externalLabel: "Open Sustainability Page",
       hasMakeFile: true,
       hasReflection: true
     },
@@ -192,6 +194,41 @@ const DH101_DATA = {
   },
 
   makes: {
+    12: `# Week 12 – Make 11: AI & Ecology
+
+## The Artifact
+
+**What does "the cloud" weigh?** An interactive visualization (Track A: Carbon Footprint) that turns the estimated 552 metric tons of CO2e from training GPT-3 into flights, cars, households, and trees.
+
+[Open the visualization and Sustainability & Ethics page](sustainability-ethics.html)
+
+## Process Notes
+
+I chose Track A, compared the assignment's figures with published research, and built the page in HTML, CSS, and JavaScript so a viewer can switch between comparisons and test their own weekly AI use.
+
+## Research Documentation
+
+**Sources.** I built this around Patterson et al. (2021) for the training footprint of GPT-3, Epoch AI (2025) and Google (2025) for the cost of a single text prompt, de Vries (2023) for the older, higher estimate, and the US EPA equivalency factors to turn tons into cars and trees. Google's 2025 Environmental Report gave me a sense of water use, and Kate Crawford's *Atlas of AI* gave me the frame: "the cloud" is physical infrastructure that depends on extraction. The flight and household figures come from the assignment sheet.
+
+**Hardest data to find.** The cost of one query was the hardest. Companies share little, and the numbers I found range from about 0.03 grams of CO2 for Google's median Gemini prompt to the 4.55 grams listed on the assignment sheet, which I could not trace to a primary source. That is more than a hundredfold gap. I also found no figure I trusted for AI video, so the value in my audit is a rough placeholder that should not be treated as a finding. I did not find a per-query number measured for Claude, the tool I use most.
+
+**Uncertainties.** The GPT-3 number is an estimate made after training, and it describes an older model, so it says little about today's larger systems. Per-query estimates depend on the model, the length of the answer, the hardware, and the electricity grid. My conversion to CO2 assumes about 0.37 kg per kilowatt-hour, which is my own simplification. Google's low figure counts its clean energy purchases, which lowers the carbon total. My weekly use is a guess from memory, not a tracked log. For these reasons, I read every number here as a sense of scale rather than an exact measurement. Better public reporting from AI companies would let me replace these estimates with real data.
+
+## Artist Statement
+
+The environmental cost that concerns me most is the one that is hidden. When I ask AI to explain a concept, nothing on my screen shows a power plant, a cooling system, or a mine. My visualization tries to undo that by turning one training run, 552 metric tons of CO2, into things I can picture: about 560 passengers flying from New York to London, or about 129 gas cars driven for a year. One of my prompts looks tiny beside that. What worries me is that billions of tiny prompts are not tiny, and most of us cannot see the total.
+
+Can AI be sustainable? I think it could become more sustainable, but I cannot honestly say it is now. It would take companies reporting energy, carbon, and water for each model and data center, new clean power to match new demand, careful choices about where data centers are built, and protection for the communities near mines, data centers, and e-waste sites.
+
+My responsibility is smaller than a company's, but it is real. I use AI to understand ideas, summarize articles, and organize my plans. I want to organize more on my own and save AI for moments when I am truly confused or want to check my thinking. That will not fix the system, but it keeps the thinking mine. I also have a responsibility to ask questions, including of my school and the companies whose tools I use, about what those tools cost the planet.
+
+## Attribution & AI Use
+
+- Tools used: Claude (AI), HTML, CSS, JavaScript
+- AI prompts (summary): I gave Claude the assignment sheet, chose Track A, and described my AI habits and what I would change.
+- What AI generated: the page code, the research summary, and drafts of the reflection, documentation, and artist statement.
+- What I decided: the track, my habits, and what I am willing to change.
+`,
     1: `# Week 1 – Make 1: Portfolio Website
 
 ## The Artifact
@@ -530,7 +567,44 @@ Direct link: [Play Penalty vs the Machine](makes/game/index.html)
       category: "Ethics & Ecology",
       icon: "🌱",
       file: "pages/sustainability.md",
-      content: `# Sustainability & Ethics\n\n### Beyond the Cloud: Material Realities\nDigital technologies are frequently marketed as weightless, ethereal, and clean. In reality, the computational infrastructure supporting modern AI depends heavily on finite terrestrial resources:\n\n- **Freshwater Consumption**: Cooling data centers evaporates millions of gallons of potable water from stressed watersheds.\n- **Energy Footprint**: Training and continuous inference for multibillion-parameter models demand enormous megawatt outputs, often powered by fossil fuels.\n- **Mineral Extraction**: Rare earth minerals, lithium, and cobalt are extracted through hazardous labor conditions across the Global South.\n\n### Ethical Commitments in this Portfolio\n- **Low-Impact Web Architecture**: This website is built without heavy JavaScript frameworks or unnecessary background analytics, drastically lowering client and server energy consumption.\n- **Systemic Critique**: Throughout our weekly makes, we do not shy away from exposing the socio-ecological tradeoffs of algorithmic hype.`
+      content: `# Sustainability & Ethics
+
+[Open the full page with the interactive visualization](sustainability-ethics.html)
+
+## My Research
+Training GPT-3 produced an estimated 552 metric tons of CO2e (Patterson et al., 2021), about 560 single-passenger flights from New York to London. A single text prompt is far smaller and much harder to pin down, and billions of prompts add up. Carbon is only one cost, alongside water, mining, and e-waste.
+
+## Data Sources
+- Patterson et al. (2021), [Carbon Emissions and Large Neural Network Training](https://arxiv.org/abs/2104.10350)
+- Epoch AI (2025), [How much energy does ChatGPT use?](https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use)
+- Google Cloud (2025), [Measuring the environmental impact of AI inference](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference)
+- de Vries (2023), *Joule*
+- US EPA, Greenhouse Gas Equivalencies Calculator
+- Google, [2025 Environmental Report](https://www.sustainability.google/google-2025-environmental-report/)
+- Crawford, K. (2021), *Atlas of AI*, Yale University Press
+- Flight, household, and 4.55 g per query figures: course assignment sheet
+
+## Personal Reflection
+
+### My AI use habits
+I use AI to help me organize my plans, explain things, summarize articles, and solve or understand concepts. I use Claude the most. I make about 4 graphs a week with AI, and I have made 1 AI video ever.
+
+### Estimated impact
+Assuming about 50 text chats a week (a rough guess, not a tracked count) plus 4 graphs, my use is about 27 Wh, or roughly 10 g of CO2 a week and about half a kilogram a year. My one video adds a one-time amount of very roughly 37 g. These are estimates with large uncertainty.
+
+### What I'm willing to change
+I want to do my own organizing and thinking instead of continuously asking AI to organize for me. When I do use it, I want to check whether my question or answer is correct, or say exactly where I am confused and ask for more explanation, so that I actually learn.
+
+### What I won't change, and why
+I will keep using AI to explain concepts I don't understand, because that is where it helps me learn. I also can't see which data center answers me or what powers it, so I can't control that part by myself.
+
+## Systemic vs. Individual
+**What individuals can do:** use AI on purpose, ask for energy and water disclosure, speak up about local data centers, and keep devices longer.
+
+**What requires systemic change:** required reporting of energy, carbon, and water; siting rules that protect local water and power; new clean energy; and mining and e-waste standards.
+
+**Who is responsible?** Mostly the companies that build these systems and the governments that regulate them. Users have a smaller but real share.
+`
     },
     {
       id: "accessibility",
