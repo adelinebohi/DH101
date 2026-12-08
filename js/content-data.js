@@ -226,7 +226,7 @@ My responsibility is smaller than a company's, but it is real. I use AI to under
 
 - Tools used: Claude (AI), HTML, CSS, JavaScript
 - AI prompts (summary): I gave Claude the assignment sheet, chose Track A, and described my AI habits and what I would change.
-- What AI generated: the page code, the research summary, and drafts of the reflection, documentation, and artist statement.
+- What AI generated: the page code and documentation.
 - What I decided: the track, my habits, and what I am willing to change.
 `,
     1: `# Week 1 – Make 1: Portfolio Website
