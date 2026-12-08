@@ -10,10 +10,10 @@ For this week's Critical Make on **Games & Play**, I created an interactive bran
   <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0 auto 1.25rem; max-width: 520px;">
     Launch the playable Twine interactive fiction project in a new tab to explore its passages, branching paths, and narrative choices.
   </p>
-  <a href="https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.92rem; padding: 0.6rem 1.25rem; text-decoration: none; display: inline-block;">🎮 Play Twine Story &rarr;</a>
+  <a href="makes/game/index.html" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.92rem; padding: 0.6rem 1.25rem; text-decoration: none; display: inline-block;">🎮 Play Twine Story &rarr;</a>
 </div>
 
-Direct link: [Play Twine Story on Twinery](https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play)
+Direct link: [Play Penalty vs the Machine](makes/game/index.html)
 
 ## Process Notes
 
@@ -31,5 +31,5 @@ Direct link: [Play Twine Story on Twinery](https://twinery.org/2/#/stories/03a9d
 ## Attribution & AI Use
 
 - **Tools Deployed:** [Twine](https://twinery.org/) (Interactive Fiction & Hypertext Storytelling).
-- **Playable Link:** [Twine Story](https://twinery.org/2/#/stories/03a9d094-0ecc-45fb-810a-7b08a9f60f6f/play)
+- **Playable Link:** [Twine Story](makes/game/index.html)
 - **Methodological Approach:** Hypertext narrative design, branching choice architecture, and critical play.
